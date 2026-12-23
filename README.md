@@ -38,6 +38,7 @@ Welcome to my project repository! This is where I document my practical experien
 ### Featured Projects
 
 | Project | Tools | Description |
+|---|---|---|
 |AI Agent Adoption Analysis |SQL, Excel, Power Bi| Analyzed AI Adoption and its impact on Workplace productivity, employee satisfaction |
 | Sales Performance Analysis | Excel, Power BI | Analysing sales performance, revenue trends, and business growth. |
 | SQL Server Management Studio(SSMS) | SQL | Exploring customer behaviour, purchasing patterns, and segmentation. |
